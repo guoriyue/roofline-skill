@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.png
+*.html
+trace.json
+.claude/
